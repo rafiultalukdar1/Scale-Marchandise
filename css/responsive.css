@@ -1,0 +1,277 @@
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+    .navbar-collapse .navbar-nav {
+        gap: 20px;
+    }
+    .hero-wrapper {
+        min-height: 600px;
+    }
+    .showcase-content h2 {
+        font-size: 30px;
+    }
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    .hero-wrapper {
+        min-height: 600px;
+        max-width: 600px;
+    }
+    .hero-top h2 {
+        font-size: 50px;
+    }
+    /* mechanism section  */
+    .mechanism-img img {
+        max-width: 150px;
+    }
+    .mechanism-content h4 {
+        font-size: 20px;
+    }
+    .img-max168 img {
+        max-width: 115px;
+    }
+    .machanism-area {
+        padding-top: 70px;
+    }
+    .section-title h2 {
+        font-size: 34px;
+    }
+    .showcase-images img {
+        max-width: 628px;
+    }
+    .showcase-area {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .showcase-wrapper {
+        padding-top: 45px;
+    }
+    .showcase-area.dreamland-area {
+        padding-top: 0;
+    }
+    /* innovate area  */
+    .innovation-area {
+        padding-top: 50px;
+    }
+    .review-area {
+        padding: 50px 0;
+    }
+    .review-wrapper {
+        padding-top: 40px;
+    }
+    .single-review-card {
+        gap: 15.6px;
+    }
+    .nav-item .nav-link::before {
+        display: none;
+    }
+}
+
+/*
+====================================
+Small Screen - Mobile
+====================================
+*/
+
+@media screen and (max-width: 767px) {
+    .hero-wrapper {
+        min-height: 500px;
+        max-width: 600px;
+    }
+    .hero-top h2 {
+        font-size: 41px;
+    }
+    .action-btn {
+        padding: 16px 30px;
+    }
+    /* mechanism section  */
+    .mechanism-img img {
+        max-width: 120px;
+    }
+    .mechanism-content h4 {
+        font-size: 18px;
+    }
+    .img-max168 img {
+        max-width: 115px;
+    }
+    .machanism-area {
+        padding-top: 50px;
+    }
+    .section-title h2 {
+        font-size: 28px;
+    }
+    .mechanism-content {
+        padding-top: 20px;
+        gap: 15px;
+    }
+    .mechanism-content p {
+        font-size: 16px;
+    }
+    .showcase-images img {
+        max-width: 628px;
+        width: 100%;
+    }
+    .showcase-area {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .showcase-wrapper {
+        padding-top: 35px;
+    }
+    .showcase-content h2 {
+        font-size: 26px;
+    }
+    .benefits-wp {
+        padding-top: 20px;
+    }
+    .benefits-wp h5 {
+        font-size: 20px;
+    }
+    .showcase-area.dreamland-area {
+        padding-top: 0;
+    }
+    /* innovate area  */
+    .innovation-area {
+        padding-top: 40px;
+    }
+    .innovation-content {
+        padding-top: 40px;
+    }
+    .innovation-inner-content p {
+        font-size: 15px;
+    }
+    .review-area {
+        padding: 50px 0;
+    }
+    .review-wrapper {
+        padding-top: 40px;
+    }
+    .single-review-card {
+        gap: 10.6px;
+    }
+    .revolution-wrapper {
+        padding: 30px 25px;
+    }
+    .revolution-wrapper .section-title p {
+        font-size: 18px;
+    }
+    .site-footer {
+        padding: 40px 0;
+    }
+    .nav-item .nav-link::before {
+        display: none;
+    }
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+
+@media screen and (max-width: 576px) {
+    .site-header {
+        padding: 0px 0;
+    }
+    .hero-wrapper {
+        min-height: auto;
+        gap: 15px;
+    }
+    .hero-top h2 {
+        font-size: 28px;
+    }
+    .hero-top span {
+        font-size: 14px;
+    }
+    .hero-content p {
+        font-size: 15px;
+    }
+    .action-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    .navbar-brand img {
+        max-width: 140px;
+    }
+    .offcanvas-title img {
+        max-width: 140px;
+    }
+    .machanism-area {
+        padding-top: 35px;
+    }
+    .section-title h2 {
+        font-size: 24px;
+    }
+    .machanism-wrapper {
+        padding-top: 30px;
+    }
+    .hero-top h2 img {
+        top: -20px;
+        max-width: 50px;
+    }
+    .showcase-area {
+        padding-top: 15px;
+    }
+    .showcase-wrapper {
+        padding-top: 25px;
+    }
+    .showcase-content h2 {
+        font-size: 20px;
+    }
+    .benefits-wp h5 {
+        font-size: 18px;
+    }
+    .benefits-wp ul {
+        padding-top: 20px;
+        gap: 10px;
+    }
+    .list-content h4 {
+        font-size: 18px;
+    }
+    .list-content {
+        gap: 0;
+    }
+    .list-content p {
+        font-size: 15px;
+    }
+    .review-area {
+        padding: 40px 0;
+    }
+    .review-wrapper {
+        padding-top: 30px;
+    }
+    .single-review-card {
+        gap: 10.6px;
+    }
+    .reviwer-info h4 {
+        font-size: 20px;
+    }
+    .review-text p {
+        font-size: 18px;
+    }
+    .revolution-wrapper {
+        padding: 20px 15px;
+    }
+    .revolution-form form {
+        padding: 20px 15px;
+        gap: 15.42px;
+    }
+    .site-footer {
+        padding: 30px 0;
+    }
+    .revolution-wrapper .section-title p {
+        font-size: 16px;
+        line-height: normal;
+        font-weight: 500;
+    }
+}
